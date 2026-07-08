@@ -9,7 +9,7 @@ export default class PersonList extends React.Component {
   componentDidMount() {
     axios.get(`https://uktfhe8aji.execute-api.us-west-2.amazonaws.com/Prod/get-todo`)
       .then(res => {
-        const persons = res.data.body;
+        const persons = res.data;
         this.setState({ persons });
       })
   }
